@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "pip-install-editable",
+      "type": "shell",
+      "command": "python -m pip install -e .",
+      "problemMatcher": []
+    }
+  ]
+}
